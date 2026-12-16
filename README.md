@@ -26,6 +26,8 @@ D:\A130E107
 │   └── model_comparison.png          # PR-AUC / ROC-AUC 視覺化比較圖
 ├── slides/
 │   └── creditcard_anomaly_detection.pptx  # 10 支演算法說明與實測簡報 (8 頁)
+├── logs/
+│   └── 20261216_session.log          # 今日指令、執行紀錄與完整程式碼 LOG 檔
 ├── generate_slides.py                # 產出 PowerPoint 簡報腳本
 ├── run_all.py                        # 一鍵依序執行全部 10 支模型並輸出比較結果
 ├── requirements.txt
