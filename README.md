@@ -28,9 +28,11 @@ D:\A130E107
 │   └── creditcard_anomaly_detection.pptx  # 10 支演算法說明與實測簡報 (8 頁)
 ├── logs/
 │   └── 20261216_session.log          # 今日指令、執行紀錄與完整程式碼 LOG 檔
+├── setup.ps1                         # 學校電腦／新環境一鍵重建腳本 (PowerShell)
 ├── generate_slides.py                # 產出 PowerPoint 簡報腳本
 ├── run_all.py                        # 一鍵依序執行全部 10 支模型並輸出比較結果
-├── requirements.txt
+├── requirements-fast.txt             # 輕量極速版套件清單（約 30 秒安裝）
+├── requirements.txt                  # 完整版套件清單（含 PyTorch/Jupyter/PPTX）
 └── README.md
 ```
 
@@ -39,6 +41,15 @@ D:\A130E107
 ## 環境建置與執行方式
 
 ### 1. 建立環境與資料集
+在學校電腦或還原後的新環境，可直接執行一鍵建置腳本：
+```powershell
+# 預設：檢查安裝 VS Code / Node.js / gh / Codex CLI + 輕量極速版套件 (約 30 秒)
+powershell -ExecutionPolicy Bypass -File .\setup.ps1
+
+# 完整版：包含 PyTorch Autoencoder、Jupyter 與簡報生成套件
+powershell -ExecutionPolicy Bypass -File .\setup.ps1 -Full
+```
+或者手動建立虛擬環境：
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1

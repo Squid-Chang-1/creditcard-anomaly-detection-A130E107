@@ -1,0 +1,10 @@
+# 輕量極速版套件清單（約 30 秒完成安裝，不含 torch / jupyter / python-pptx）
+# 可執行 01~04 與 06~10 共 9 支演算法；若需跑 05_PyTorchAutoencoder 或簡報生成請改用 requirements.txt
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
